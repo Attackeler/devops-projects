@@ -1,0 +1,4 @@
+backup-output/
+logs/
+*.tar.xz
+*.tar.gz
